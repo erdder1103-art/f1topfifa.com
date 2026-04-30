@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>F1TOP 2026 FIFA世界杯 合營伙伴計畫</title>
+  <meta name="description" content="F1TOP 2026 FIFA世界杯合營伙伴計畫，世界杯首單100%包賠，全網最高負盈利代理60%。" />
+  <meta name="theme-color" content="#021b12" />
+
+  <meta property="og:title" content="F1TOP 2026 FIFA世界杯 合營伙伴計畫" />
+  <meta property="og:description" content="加入我們，成為世界杯合夥人，共享世界杯紅利，共創財富未來。" />
+  <meta property="og:image" content="assets/f1top-worldcup-promo.jpg" />
+
+  <!-- Meta Pixel Code -->
+  <script>
+    window.APP_CONFIG = {
+      PIXEL_IDS: [
+        '1519869539851265'
+      ],
+      TELEGRAM_URL: 'https://t.me/F1TOP_DL',
+      REDIRECT_DELAY: 650
+    };
+
+    !function(f,b,e,v,n,t,s){
+      if(f.fbq)return;
+      n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+      t=b.createElement(e);t.async=!0;t.src=v;
+      s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)
+    }(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+    window.APP_CONFIG.PIXEL_IDS
+      .filter(function(id){ return id && id !== 'YOUR_PIXEL_ID_HERE'; })
+      .forEach(function(pixelId){ fbq('init', pixelId); });
+
+    if (window.APP_CONFIG.PIXEL_IDS.length) {
+      fbq('track', 'PageView');
+      fbq('track', 'ViewContent', {
+        content_name: 'F1TOP 2026 FIFA World Cup Partner Plan',
+        content_category: 'World Cup Partner Landing Page'
+      });
+    }
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1519869539851265&ev=PageView&noscript=1" />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root{
+      --green:#00e48a;
+      --green-soft:#7dffc6;
+      --gold:#ffd36a;
+      --gold2:#f4a11b;
+      --dark:#03140f;
+      --white:#fff;
+      --muted:#cce8dd;
+      --line:rgba(255,255,255,.18);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      min-height:100vh;
+      font-family:Arial,"Microsoft YaHei","PingFang SC",sans-serif;
+      color:var(--white);
+      background:
+        radial-gradient(circle at 50% -14%, rgba(36,149,255,.28) 0 20%, transparent 49%),
+        radial-gradient(circle at 16% 15%, rgba(0,228,138,.16), transparent 29%),
+        radial-gradient(circle at 88% 28%, rgba(255,211,106,.18), transparent 26%),
+        linear-gradient(180deg,#041c1b 0%,#061411 44%,#020706 100%);
+      overflow-x:hidden;
+    }
+    body:before{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      background:
+        linear-gradient(rgba(255,255,255,.028) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.022) 1px, transparent 1px);
+      background-size:44px 44px;
+      mask-image:linear-gradient(to bottom, rgba(0,0,0,.72), transparent 76%);
+      z-index:0;
+    }
+    .stadium-light{
+      position:fixed;
+      top:-72px;
+      width:270px;
+      height:285px;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(255,255,255,.72), rgba(100,200,255,.17) 36%, transparent 69%);
+      filter:blur(11px);
+      opacity:.52;
+      pointer-events:none;
+      z-index:0;
+      animation:pulseLight 3.8s ease-in-out infinite alternate;
+    }
+    .stadium-light.left{left:-90px}.stadium-light.right{right:-90px;animation-delay:.9s}
+    @keyframes pulseLight{from{transform:scale(.97);opacity:.38}to{transform:scale(1.06);opacity:.62}}
+
+    .pitch-glow{
+      position:fixed;
+      left:50%;bottom:-120px;
+      width:min(980px,118vw);height:390px;
+      transform:translateX(-50%);
+      pointer-events:none;z-index:0;opacity:.42;
+      background:
+        radial-gradient(ellipse at center, transparent 0 23%, rgba(255,255,255,.14) 24% 24.4%, transparent 25%),
+        linear-gradient(90deg, transparent 0 49.7%, rgba(255,255,255,.14) 49.8% 50.2%, transparent 50.3%),
+        radial-gradient(ellipse at center, rgba(0,228,138,.20), transparent 70%);
+      border-top:2px solid rgba(255,255,255,.15);
+      border-radius:50% 50% 0 0;
+      filter:blur(.1px);
+    }
+    .grass{
+      position:fixed;left:0;right:0;bottom:0;height:25vh;z-index:0;pointer-events:none;
+      background:
+        linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px),
+        repeating-linear-gradient(90deg, rgba(0,125,65,.26) 0 70px, rgba(0,72,43,.30) 70px 140px),
+        linear-gradient(180deg, transparent, rgba(0,100,48,.72));
+      transform:perspective(560px) rotateX(62deg);transform-origin:bottom;
+    }
+    .particles{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+    .particles i{
+      position:absolute;width:6px;height:6px;border-radius:50%;
+      background:rgba(255,214,96,.68);box-shadow:0 0 14px rgba(255,214,96,.55);
+      animation:floatUp 6s ease-in-out infinite;
+    }
+    .particles i:nth-child(1){left:12%;top:72%;animation-delay:.2s}.particles i:nth-child(2){left:24%;top:78%;animation-delay:1.4s;width:4px;height:4px}.particles i:nth-child(3){left:72%;top:70%;animation-delay:.9s}.particles i:nth-child(4){left:88%;top:76%;animation-delay:2.1s;width:5px;height:5px}.particles i:nth-child(5){left:48%;top:82%;animation-delay:1.8s;width:4px;height:4px}
+    @keyframes floatUp{0%,100%{transform:translateY(0);opacity:.22}45%{transform:translateY(-52px);opacity:.72}}
+
+    .wrap{position:relative;z-index:1;width:min(100%,980px);margin:0 auto;padding:22px 16px 120px}
+    .hero{
+      position:relative;
+      overflow:hidden;
+      border:1px solid var(--line);
+      border-radius:28px;
+      background:linear-gradient(180deg, rgba(0,0,0,.44), rgba(3,36,26,.74));
+      box-shadow:0 20px 80px rgba(0,0,0,.5), inset 0 0 34px rgba(0,228,138,.10);
+      padding:18px 14px 22px;
+      isolation:isolate;
+    }
+    .hero:before{
+      content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(0,228,138,.16), transparent 38%),
+        radial-gradient(circle at 20% 38%, rgba(255,211,106,.10), transparent 24%),
+        radial-gradient(circle at 80% 45%, rgba(36,149,255,.12), transparent 28%);
+    }
+    .hero:after{
+      content:"";position:absolute;left:14px;right:14px;top:14px;height:1px;pointer-events:none;
+      background:linear-gradient(90deg, transparent, rgba(255,211,106,.75), transparent);
+      opacity:.75;
+    }
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative;z-index:1;margin-bottom:12px}
+    .logo-img{width:150px;max-width:48vw;height:auto;display:block;filter:drop-shadow(0 8px 18px rgba(0,0,0,.42)) drop-shadow(0 0 16px rgba(255,190,0,.10))}
+    .tag{border:1px solid rgba(255,211,106,.55);color:#ffe7a4;background:rgba(255,211,106,.09);padding:8px 12px;border-radius:999px;font-weight:900;font-size:13px;white-space:nowrap;box-shadow:0 0 18px rgba(255,211,106,.08)}
+    .promo-img{position:relative;z-index:1;width:100%;border-radius:22px;display:block;border:1px solid rgba(255,255,255,.2);box-shadow:0 14px 50px rgba(0,0,0,.42)}
+    .headline{position:relative;z-index:1;text-align:center;padding:18px 6px 8px}
+    .eyebrow{margin:0 0 8px;color:#ffe27d;font-weight:1000;letter-spacing:1px;text-shadow:0 0 18px rgba(255,211,106,.35)}
+    h1{margin:0;font-size:clamp(32px,8vw,66px);line-height:1.02;font-weight:1000;letter-spacing:-2px;text-shadow:0 5px 0 rgba(0,0,0,.32),0 0 26px rgba(0,228,138,.34)}
+    .green-title{display:inline-block;background:linear-gradient(180deg,#eafff2 0%,#62ffbd 45%,#0fb66f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.25)}
+    .sub{margin:10px auto 0;max-width:720px;color:var(--muted);font-weight:900;font-size:clamp(16px,4vw,24px);line-height:1.45}
+    .shield{
+      margin:14px auto 18px;position:relative;z-index:1;width:min(92%,420px);min-height:180px;
+      display:flex;align-items:center;justify-content:center;text-align:center;flex-direction:column;padding:24px 18px 36px;
+      color:#432200;font-weight:1000;
+      background:linear-gradient(145deg,#fff1aa,#dca334 45%,#ffe188 55%,#9b5c10);
+      clip-path:polygon(50% 0,92% 18%,82% 76%,50% 100%,18% 76%,8% 18%);
+      filter:drop-shadow(0 16px 24px rgba(0,0,0,.42));
+    }
+    .shield:after{content:"";position:absolute;inset:14% 23% 18% 23%;border-radius:50%;background:radial-gradient(circle, rgba(255,255,255,.26), transparent 58%);pointer-events:none;mix-blend-mode:screen}
+    .shield .small{font-size:clamp(22px,6vw,34px);line-height:1.2}.shield .big{font-size:clamp(58px,18vw,104px);line-height:.9;text-shadow:0 4px 0 rgba(255,255,255,.28)}
+    .stats{display:grid;grid-template-columns:1fr;gap:12px;margin:18px 0;position:relative;z-index:1}
+    @media (min-width:720px){.stats{grid-template-columns:1fr 1fr 1fr}}
+    .stat{
+      background:linear-gradient(180deg, rgba(92,44,13,.86), rgba(43,20,8,.92));
+      border:2px solid rgba(255,211,106,.9);
+      border-radius:18px;
+      padding:16px 12px;text-align:center;
+      box-shadow:0 0 0 2px rgba(255,117,0,.22),0 0 28px rgba(255,179,0,.20),inset 0 0 18px rgba(255,255,255,.08);
+    }
+    .stat b{display:block;font-size:clamp(26px,8vw,44px);color:#f9ff00;line-height:1;text-shadow:0 2px 0 #5a2600}
+    .stat span{display:block;margin-bottom:7px;font-size:18px;font-weight:900;color:#fff}
+    .cta-zone{position:relative;z-index:1;background:linear-gradient(180deg, rgba(0,98,61,.8), rgba(0,44,29,.92));border:1px solid rgba(0,228,138,.42);border-radius:24px;padding:18px 14px;text-align:center;box-shadow:inset 0 0 26px rgba(0,228,138,.1)}
+    .cta-copy{font-size:clamp(22px,6vw,44px);font-weight:1000;line-height:1.18;margin:0 0 8px;text-shadow:0 4px 0 rgba(0,0,0,.34)}
+    .cta-copy strong{color:#ffdf4f}.desc{margin:0 auto 16px;max-width:700px;color:#e5fff3;font-weight:800;font-size:16px;line-height:1.6}
+    .cta-btn{
+      width:100%;max-width:620px;border:0;border-radius:20px;padding:18px 20px;
+      color:#201100;font-size:clamp(20px,5vw,30px);font-weight:1000;cursor:pointer;
+      background:linear-gradient(180deg,#fff098,#ffc83d 48%,#f18a00 100%);
+      box-shadow:0 12px 0 #7b3f00,0 18px 38px rgba(255,176,0,.34),inset 0 2px 0 rgba(255,255,255,.7);
+      transition:transform .12s ease, box-shadow .12s ease, filter .12s ease;
+      position:relative;overflow:hidden;
+    }
+    .cta-btn:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg, transparent 0 35%, rgba(255,255,255,.55) 48%, transparent 62%);transform:translateX(-100%);animation:btnShine 2.7s ease-in-out infinite}
+    @keyframes btnShine{55%,100%{transform:translateX(100%)}}
+    .cta-btn:hover{filter:brightness(1.04)}
+    .cta-btn:active{transform:translateY(6px);box-shadow:0 6px 0 #7b3f00,0 10px 24px rgba(255,176,0,.28)}
+    .features{display:grid;grid-template-columns:1fr;gap:12px;margin-top:16px}
+    @media (min-width:720px){.features{grid-template-columns:repeat(3,1fr)}}
+    .feature{border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:14px;background:rgba(255,255,255,.07);font-weight:800;color:#eafff5;line-height:1.45}.feature i{font-style:normal;color:#ffdc55;margin-right:4px}
+    .floating-cta{position:fixed;left:12px;right:12px;bottom:14px;z-index:9;display:flex;justify-content:center;pointer-events:none}.floating-cta button{pointer-events:auto;max-width:760px}
+    .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);background:rgba(0,0,0,.82);border:1px solid rgba(255,211,106,.55);border-radius:999px;padding:10px 16px;color:#fff;font-weight:800;z-index:10;opacity:0;transition:.2s;white-space:nowrap}.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+    @media (max-width:520px){.topbar{align-items:flex-start}.tag{font-size:12px;padding:7px 9px}.logo-img{width:122px}.wrap{padding:14px 10px 114px}.hero{border-radius:22px;padding:14px 10px 18px}.shield{min-height:160px}.floating-cta{left:10px;right:10px}.cta-btn{border-radius:18px}}
+    @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="stadium-light left"></div>
+  <div class="stadium-light right"></div>
+  <div class="pitch-glow"></div>
+  <div class="grass"></div>
+  <div class="particles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+  <div class="wrap">
+    <section class="hero">
+      <div class="topbar">
+        <img class="logo-img" src="assets/logo_dark-CT0cl6QS.png" alt="F1.top" />
+        <div class="tag">2026 FIFA 世界杯合作招募</div>
+      </div>
+
+      <div class="headline">
+        <p class="eyebrow">启航 2026 | FIFA世界杯</p>
+        <h1><span class="green-title">合營伙伴計畫</span></h1>
+        <p class="sub">世界杯首單100%包賠，加入我們，成為世界杯合夥人。</p>
+      </div>
+
+      <div class="shield" aria-label="全網最高負盈利代理60%">
+        <div class="small">全网最高<br/>负盈利代理</div>
+        <div class="big">60%</div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><span>開通代理</span><b>300U</b><span>起步就送</span></div>
+        <div class="stat"><span>有效會員加碼</span><b>30U</b><span>當月最高送1万U</span></div>
+        <div class="stat"><span>淨存達標</span><b>588U</b><span>每天最高拿</span></div>
+      </div>
+
+      <div class="cta-zone">
+        <p class="cta-copy">加入我們・成為 <strong>世界杯</strong> 合夥人</p>
+        <p class="desc">共享世界杯紅利，共創財富未來。點擊下方按鈕，立即前往 Telegram 聯絡官方，了解代理合作與活動方案。</p>
+        <button class="cta-btn" onclick="goTelegram('main_cta')">⚽ 立即加入合營計畫</button>
+        <div class="features">
+          <div class="feature"><i>🏟</i> 世界杯主題代理活動</div>
+          <div class="feature"><i>🏆</i> 全網最高負盈利代理60%</div>
+          <div class="feature"><i>⚽</i> Telegram 官方專人對接</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="floating-cta">
+    <button class="cta-btn" onclick="goTelegram('sticky_cta')">⚽ 立即聯絡官方</button>
+  </div>
+  <div id="toast" class="toast">正在前往 Telegram...</div>
+
+  <script>
+    var clicked = false;
+
+    function hasPixel(){
+      return window.APP_CONFIG.PIXEL_IDS.some(function(id){ return id && id !== 'YOUR_PIXEL_ID_HERE'; });
+    }
+
+    function safeTrack(eventName, params){
+      try{
+        if(hasPixel() && typeof fbq === 'function'){
+          fbq('track', eventName, params || {});
+        }
+      }catch(e){
+        console.warn('Pixel tracking failed:', e);
+      }
+    }
+
+    function goTelegram(source){
+      if(clicked) return;
+      clicked = true;
+
+      var toast = document.getElementById('toast');
+      toast.classList.add('show');
+
+      safeTrack('Lead', {
+        content_name: 'F1TOP 2026 FIFA World Cup Partner Lead',
+        content_category: 'Partner Program',
+        source: source || 'cta',
+        destination: 'Telegram'
+      });
+
+      safeTrack('Contact', {
+        content_name: 'F1TOP Telegram Contact',
+        content_category: 'Telegram Contact',
+        source: source || 'cta',
+        destination: 'Telegram'
+      });
+
+      setTimeout(function(){
+        window.location.href = window.APP_CONFIG.TELEGRAM_URL;
+      }, window.APP_CONFIG.REDIRECT_DELAY);
+    }
+  </script>
+</body>
+</html>
